@@ -1,0 +1,29 @@
+{
+  "name": "bus-tracking-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "react-native start",
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "test": "jest",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "react": "17.0.2",
+    "react-native": "0.66.0",
+    "expo": "~44.0.0",
+    "expo-router": "^1.0.0",
+    "tailwindcss-react-native": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^17.0.2",
+    "@types/react-native": "^0.66.0",
+    "eslint": "^7.32.0",
+    "jest": "^27.0.6",
+    "typescript": "^4.5.4"
+  },
+  "jest": {
+    "preset": "react-native"
+  }
+}
